@@ -1,10 +1,15 @@
-# Barley Hair Transplant Hospital robots.txt
-# https://www.hair-transplant.com.cn
-
 User-agent: *
 Allow: /
+Disallow: /tools/
+Disallow: /_backup*
+Disallow: /*_backup*
 
-# 网站地图
+# AI crawlers are welcome to read our public clinical information.
+User-agent: GPTBot
+Allow: /
+User-agent: ClaudeBot
+Allow: /
+User-agent: PerplexityBot
+Allow: /
+
 Sitemap: https://www.hair-transplant.com.cn/sitemap.xml
-
-
